@@ -1,0 +1,6 @@
+name: pulumi-guestbook-monitoring
+runtime:
+  name: nodejs
+  options:
+    packagemanager: npm
+description: Kubernetes Guestbook with local Prometheus and Grafana monitoring.

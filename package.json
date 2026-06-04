@@ -1,0 +1,19 @@
+{
+  "name": "pulumi-guestbook-monitoring",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "preview": "pulumi preview",
+    "up": "pulumi up"
+  },
+  "dependencies": {
+    "@pulumi/kubernetes": "^4.28.0",
+    "@pulumi/pulumi": "^3.228.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.14",
+    "typescript": "^5.8.3"
+  }
+}
